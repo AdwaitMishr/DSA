@@ -289,6 +289,7 @@ My repo for all the important theory and questions realted to dsa for quick revi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/AdwaitMishr/DSA/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/AdwaitMishr/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0396-rotate-function](https://github.com/AdwaitMishr/DSA/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/AdwaitMishr/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdwaitMishr/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -671,4 +672,8 @@ My repo for all the important theory and questions realted to dsa for quick revi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0295-find-median-from-data-stream](https://github.com/AdwaitMishr/DSA/tree/main/0295-find-median-from-data-stream/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AdwaitMishr/DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
